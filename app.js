@@ -13,10 +13,10 @@ const saveDemo=()=>{try{localStorage.setItem('vpf-hub-demo',JSON.stringify(S.dem
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const val=v=>esc(D.display(v)),text=v=>esc(v??'—'),clubId=n=>{const m=String(n).match(/#\s*(\d+)/);return m?Number(m[1]):null};
 const localArt=f=>'assets/vpf/'+f,oldArt=f=>cfg.oldAssets+f;
-const img=(url,cls='',alt='',fallback='')=>`<img src="${esc(url)}" class="${esc(cls)}" alt="${esc(alt)}" decoding="async" loading="${cls==='king'?'eager':'lazy'}"${fallback?` data-fallback="${esc(fallback)}"`:''}>`;
+const img=(url,cls='',alt='',fallback='')=>`<img src="${esc(url)}" class="${esc(cls)}" alt="${esc(alt)}" decoding="async" loading="${(cls==='king'||cls==='backchar')?'eager':'lazy'}"${fallback?` data-fallback="${esc(fallback)}"`:''}>`;
 const art=(f,cls='',alt='')=>img(localArt(f),cls,alt,oldArt(f));
-const model=(n,cls='')=>img(cfg.brawlerCdn+'model/'+(16000000+n)+'.png',cls,'',oldArt('lou.png'));
-const portrait=n=>img(cfg.brawlerCdn+'borderless/'+(n||16000023)+'.png','','',oldArt('vpf-logo.png'));
+const model=(n,cls='')=>img(cfg.brawlerCdn+'model/'+(16000000+n)+'.png',cls,'',localArt('lou.png'));
+const portrait=n=>img(cfg.brawlerCdn+'borderless/'+(n||16000023)+'.png','','',localArt('vpf-logo.png'));
 const logo=()=>`<div class="brand">${art('vpf-logo.png','','VPF')}<div class="brandname">VOOPOOFAMILY<small>VPF HUB</small></div></div>`;
 const title=(e,h,p)=>`<div class="head"><div class="eyebrow">${e}</div><h1>${h}</h1><p>${p}</p></div>`;
 const sec=(h,go,l='Смотреть все →')=>`<div class="sectionhead"><h2>${h}</h2>${go?`<button class="link" data-go="${go}">${l}</button>`:''}</div>`;

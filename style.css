@@ -6,75 +6,82 @@
 @media(max-width:360px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.herocopy{padding:18px 15px 0}.heroart{height:150px;min-height:150px}.heroart .king{width:64%;height:115%;right:3%}.heroart .backchar{width:40%;height:96%;left:7%}.hero h1{font-size:28px}.topactions>.badge{display:none}.stat strong{font-size:17px}.stat .small{font-size:10px}.feature{min-height:145px;padding:10px}.feature h3{font-size:16px;max-width:100%}.score{font-size:14px}.rankrow{gap:6px}.rank{min-width:17px}.avatar{width:34px;height:34px}.grid2{gap:7px}.gamebanner{padding:12px}.gamebanner img{height:100px}.sectionhead h2{font-size:18px}.link{font-size:11px}.btn{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 @media(max-width:700px){.app.collapsed .mobilebrand .brandname{display:block}.mobilebrand .brand{justify-content:flex-start}.mobilebrand .brandname{max-width:145px}}
-/* Исправление отображения персонажей */
 
-.heroart .king {
-    width: 88%;
-    height: 94%;
-    right: 5%;
-    bottom: 2%;
-    object-fit: contain;
+/* VPF artwork layout: preserve full source proportions, without clipping. */
+.heroart {
+  display:grid;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+  align-items:end;
+  gap:clamp(6px,1vw,14px);
+  padding:24px 24px 24px 8px;
+  height:auto;
+  min-height:0;
+  align-self:stretch;
 }
-
+.heroart::before { z-index:-1; }
+.heroart .king,
 .heroart .backchar {
-    width: 42%;
-    height: 72%;
-    left: 2%;
-    bottom: 2%;
-    object-fit: contain;
+  position:relative;
+  inset:auto;
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:clamp(130px,22vw,320px);
+  max-height:none;
+  object-fit:contain;
+  object-position:center bottom;
+  align-self:end;
 }
-
+.heroart .backchar { height:clamp(110px,17vw,245px); }
+.feature {
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+  grid-template-rows:auto 1fr auto;
+  grid-template-areas:"eyebrow art" "title art" "description art";
+  align-items:end;
+  column-gap:12px;
+}
+.feature .eyebrow {
+  grid-area:eyebrow;
+  align-self:start;
+  margin:0;
+}
+.feature h3 { grid-area:title; max-width:100%; margin:8px 0 4px; }
+.feature p { grid-area:description; max-width:100%; }
 .feature img {
-    width: 44%;
-    height: 85%;
-    right: 3%;
-    bottom: 5%;
-    object-fit: contain;
+  grid-area:art;
+  position:relative;
+  inset:auto;
+  z-index:0;
+  width:100%;
+  max-width:100%;
+  height:clamp(90px,12vw,160px);
+  object-fit:contain;
+  object-position:center;
+  align-self:center;
 }
-
-.feature h3,
-.feature p {
-    max-width: 58%;
+.gamebanner img { object-fit:contain; object-position:center; max-width:100%; }
+@media (max-width:700px) {
+  .heroart { padding:14px 12px 14px 4px; gap:6px; }
+  .heroart .king { height:clamp(115px,24vw,190px); }
+  .heroart .backchar { height:clamp(95px,20vw,150px); }
+  .feature { column-gap:7px; }
+  .feature img { height:clamp(72px,17vw,120px); }
 }
-
-.gamebanner img {
-    object-fit: contain;
-    object-position: center;
-}
-
-/* Адаптация под смартфоны */
-
-@media (max-width: 700px) {
-    .heroart .king {
-        width: 88%;
-        height: 90%;
-        right: 3%;
-    }
-
-    .heroart .backchar {
-        width: 42%;
-        height: 65%;
-        left: 2%;
-    }
-
-    .feature img {
-        width: 42%;
-        height: 78%;
-        right: 3%;
-        bottom: 5%;
-    }
-}
-
-@media (max-width: 360px) {
-    .heroart .king {
-        width: 60%;
-        height: 94%;
-        right: 5%;
-    }
-
-    .heroart .backchar {
-        width: 35%;
-        height: 82%;
-        left: 5%;
-    }
+@media (max-width:520px) {
+  .hero { grid-template-columns:minmax(0,1fr); min-height:0; }
+  .herocopy { padding:20px 16px 0; }
+  .heroart { width:100%; padding:8px 16px 16px; }
+  .heroart .king { height:clamp(120px,38vw,190px); }
+  .heroart .backchar { height:clamp(105px,30vw,150px); }
+  .feature {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto auto auto 1fr;
+    grid-template-areas:"eyebrow" "art" "title" "description";
+    align-items:start;
+    row-gap:5px;
+    min-height:0;
+  }
+  .feature img { height:clamp(85px,25vw,135px); }
+  .feature h3 { margin:0; font-size:clamp(15px,4vw,18px); }
 }
