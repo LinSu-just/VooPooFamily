@@ -3,11 +3,12 @@ window.VPF_CONFIG = Object.freeze({
   apiBase: '', // HTTPS URL будущего API, без завершающего слеша, например https://api.example.com
   sheetId: '1MudKA6z5i5FjVs3tUEpEoR8tv4zz_M9yv4LMLkIQ6RA', // опубликованный ID из старого сайта
   sheetEnabled: true,
-  refreshMs: 5 * 60 * 1000,
+  sheetGid: 0, // LinSu: опубликованная сводка
+  refreshMs: 2 * 60 * 1000, // проверка публикации при активной вкладке
   channelUrl: 'https://t.me/VooPooRUS_BS',
   botUrl: 'https://t.me/VooPooRUS_bot',
   oldAssets: 'https://linsu-just.github.io/VooPooRUS/assets/vpf/',
   brawlerCdn: 'https://cdn.brawlify.com/brawlers/',
   clubCount: 10,
-  demoEnabled: true // только локальная демонстрация, без настоящих начислений
+  demoEnabled: false // реальные кошельки и кодовые слова требуют авторизации; тренировочные игры остаются
 });
