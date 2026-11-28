@@ -1,7 +1,8 @@
 /* Только публичные параметры. Никогда не помещайте сюда токен бота или ключи API. */
 window.VPF_CONFIG = Object.freeze({
   apiBase: location.pathname.startsWith('/hub/') ? '/hub' : '', // optional HTTPS preview API, without trailing slash
-  authEnabled: location.pathname.startsWith('/hub/'), // personal data remains disabled until Telegram initData verification is deployed
+  profileApi: 'https://bot-voporsaa.onrender.com/hub', // isolated, read-only snapshot API
+  authEnabled: true, // only signed Telegram initData; server restricts access to two testers
   sheetId: '1MudKA6z5i5FjVs3tUEpEoR8tv4zz_M9yv4LMLkIQ6RA', // опубликованный ID из старого сайта
   sheetEnabled: true,
   sheetGid: 0, // LinSu: опубликованная сводка
