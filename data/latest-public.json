@@ -1,0 +1,518 @@
+{
+  "season": "2026-11",
+  "updated": "27.11.2026 · 20:59:46",
+  "source": "Публичная таблица VPF",
+  "plus": 226336,
+  "total": 17757565,
+  "topClubs": [
+    [
+      "VooPooFamily #2",
+      36480
+    ],
+    [
+      "VooPooFamily #8",
+      35786
+    ],
+    [
+      "VooPooFamily #3",
+      31162
+    ],
+    [
+      "VooPooFamily #4",
+      25949
+    ],
+    [
+      "VooPooFamily #9",
+      23561
+    ],
+    [
+      "VooPooFamily #1",
+      20133
+    ],
+    [
+      "VooPooFamily #5",
+      16797
+    ],
+    [
+      "VooPooFamily #6",
+      16521
+    ],
+    [
+      "VooPooFamily #7",
+      11560
+    ],
+    [
+      "VooPooFamily#10",
+      8387
+    ]
+  ],
+  "clubTotals": [
+    [
+      "VooPooFamily #2",
+      36480
+    ],
+    [
+      "VooPooFamily #8",
+      35786
+    ],
+    [
+      "VooPooFamily #3",
+      31162
+    ],
+    [
+      "VooPooFamily #4",
+      25949
+    ],
+    [
+      "VooPooFamily #9",
+      23561
+    ],
+    [
+      "VooPooFamily #1",
+      20133
+    ],
+    [
+      "VooPooFamily #5",
+      16797
+    ],
+    [
+      "VooPooFamily #6",
+      16521
+    ],
+    [
+      "VooPooFamily #7",
+      11560
+    ],
+    [
+      "VooPooFamily#10",
+      8387
+    ]
+  ],
+  "members": [
+    [
+      "VooPooFamily #2",
+      24
+    ],
+    [
+      "VooPooFamily #4",
+      22
+    ],
+    [
+      "VooPooFamily #8",
+      18
+    ],
+    [
+      "VooPooFamily #1",
+      17
+    ],
+    [
+      "VooPooFamily #9",
+      15
+    ],
+    [
+      "VooPooFamily #3",
+      14
+    ],
+    [
+      "VooPooFamily #6",
+      14
+    ],
+    [
+      "VooPooFamily #5",
+      11
+    ],
+    [
+      "VooPooFamily#10",
+      10
+    ],
+    [
+      "VooPooFamily #7",
+      5
+    ]
+  ],
+  "effective": [
+    [
+      "VooPooFamily #7",
+      "11 560 / 2 312 ⚡"
+    ],
+    [
+      "VooPooFamily #3",
+      "31 162 / 2 226 ⚡"
+    ],
+    [
+      "VooPooFamily #8",
+      "35 786 / 1 988 ⚡"
+    ],
+    [
+      "VooPooFamily #9",
+      "23 561 / 1 571 ⚡"
+    ],
+    [
+      "VooPooFamily #5",
+      "16 797 / 1 527 ⚡"
+    ],
+    [
+      "VooPooFamily #2",
+      "36 480 / 1 520 ⚡"
+    ],
+    [
+      "VooPooFamily #1",
+      "20 133 / 1 184 ⚡"
+    ],
+    [
+      "VooPooFamily #6",
+      "16 521 / 1 180 ⚡"
+    ],
+    [
+      "VooPooFamily #4",
+      "25 949 / 1 180 ⚡"
+    ],
+    [
+      "VooPooFamily#10",
+      "8 387 / 839 ⚡"
+    ]
+  ],
+  "pushers": [
+    [
+      "VPF| BLVCK",
+      10675
+    ],
+    [
+      "VPF|Tem4Ik",
+      9224
+    ],
+    [
+      "VPF|Sifny",
+      7919
+    ]
+  ],
+  "clubPushersByClub": {
+    "1": [
+      [
+        "VPF|Fengᴷⁱˡˡᵧₒᵤ",
+        3781
+      ],
+      [
+        "VPF|ᴛʀɪᴢᴇxxx💍",
+        3369
+      ],
+      [
+        "Velion🥵",
+        3204
+      ]
+    ],
+    "2": [
+      [
+        "VPF |😵IVA4N🥵",
+        4935
+      ],
+      [
+        "VPF|Genesis",
+        3554
+      ],
+      [
+        "VPF | kriss🌻🧣",
+        3113
+      ]
+    ],
+    "3": [
+      [
+        "VPF | LONELY",
+        4732
+      ],
+      [
+        "VPF|Dernix🌙",
+        4673
+      ],
+      [
+        "VPF|zagar?",
+        4315
+      ]
+    ],
+    "4": [
+      [
+        "VPF| BLVCK",
+        10675
+      ],
+      [
+        "psychókid",
+        2426
+      ],
+      [
+        "VPF|LINE💕",
+        2240
+      ]
+    ],
+    "5": [
+      [
+        "VPF|🖤Hyunlix🖤",
+        4576
+      ],
+      [
+        "VPF/сигма бобой",
+        3382
+      ],
+      [
+        "VPF | °Ahah°",
+        2381
+      ]
+    ],
+    "6": [
+      [
+        "VPF/EliZ☬en神",
+        5834
+      ],
+      [
+        "VPF|Madara",
+        3266
+      ],
+      [
+        "VPF|Fantom⚡️",
+        2563
+      ]
+    ],
+    "7": [
+      [
+        "VPF|Tem4Ik",
+        9224
+      ],
+      [
+        "DVDshnik",
+        7499
+      ],
+      [
+        "VPF|floowpnpP",
+        1222
+      ]
+    ],
+    "8": [
+      [
+        "VPF|Sifny",
+        7919
+      ],
+      [
+        "txlted санерi🤍",
+        3984
+      ],
+      [
+        "VPF|Hert1x",
+        3494
+      ]
+    ],
+    "9": [
+      [
+        "VPF | ZêRøX",
+        6253
+      ],
+      [
+        "VPF|bimba",
+        5348
+      ],
+      [
+        "VPF|monolit?",
+        3960
+      ]
+    ],
+    "10": [
+      [
+        "Морг Waze",
+        5438
+      ],
+      [
+        "FL1CK|TP",
+        3736
+      ],
+      [
+        "ЧИТЕР 999",
+        3324
+      ]
+    ]
+  },
+  "clubPushers": [
+    [
+      "1",
+      "VPF|Fengᴷⁱˡˡᵧₒᵤ",
+      3781
+    ],
+    [
+      "2",
+      "VPF |😵IVA4N🥵",
+      4935
+    ],
+    [
+      "3",
+      "VPF | LONELY",
+      4732
+    ],
+    [
+      "4",
+      "VPF| BLVCK",
+      10675
+    ],
+    [
+      "5",
+      "VPF|🖤Hyunlix🖤",
+      4576
+    ],
+    [
+      "6",
+      "VPF/EliZ☬en神",
+      5834
+    ],
+    [
+      "7",
+      "VPF|Tem4Ik",
+      9224
+    ],
+    [
+      "8",
+      "VPF|Sifny",
+      7919
+    ],
+    [
+      "9",
+      "VPF | ZêRøX",
+      6253
+    ],
+    [
+      "10",
+      "Морг Waze",
+      5438
+    ]
+  ],
+  "x3": [
+    [
+      "VPF|Sifny",
+      648
+    ],
+    [
+      "VPF | NuTti",
+      639
+    ],
+    [
+      "VPF|Hila",
+      621
+    ]
+  ],
+  "solo": [
+    [
+      "VPF|Tem4Ik",
+      260
+    ],
+    [
+      "VPF| BLVCK",
+      195
+    ],
+    [
+      "DVDshnik",
+      164
+    ]
+  ],
+  "shd": [
+    [
+      "VPF|Tem4Ik",
+      279
+    ],
+    [
+      "VPF| BLVCK",
+      260
+    ],
+    [
+      "Морг Waze",
+      214
+    ]
+  ],
+  "wins": [
+    [
+      "VPF| BLVCK",
+      748
+    ],
+    [
+      "DVDshnik",
+      746
+    ],
+    [
+      "VPF | ZêRøX",
+      726
+    ]
+  ],
+  "brawlers": [
+    [
+      "あなたの王様",
+      "SIRIUS",
+      3019
+    ],
+    [
+      "『桜|𝑫𝒂𝒗𝒊𝒐❦』",
+      "ALLI",
+      3008
+    ],
+    [
+      "VPF | MikaS 夜",
+      "JUJU",
+      3005
+    ]
+  ],
+  "top10": [
+    [
+      "VPF| BLVCK",
+      10675
+    ],
+    [
+      "VPF|Tem4Ik",
+      9224
+    ],
+    [
+      "VPF|Sifny",
+      7919
+    ],
+    [
+      "VPF | ZêRøX",
+      6253
+    ],
+    [
+      "VPF/EliZ☬en神",
+      5834
+    ],
+    [
+      "VPF|bimba",
+      5348
+    ],
+    [
+      "VPF |😵IVA4N🥵",
+      4935
+    ],
+    [
+      "VPF | LONELY",
+      4732
+    ],
+    [
+      "VPF|Dernix🌙",
+      4673
+    ],
+    [
+      "VPF|🖤Hyunlix🖤",
+      4576
+    ]
+  ],
+  "tournament": [],
+  "players": [],
+  "antiClub": null,
+  "anti3": [
+    "VPF | Dark",
+    2
+  ],
+  "antiWins": [
+    "конченый",
+    2
+  ],
+  "antiPusher": [
+    "fear my skill.",
+    3
+  ],
+  "antiBrawler": [
+    "VPF | Vilka?",
+    "ANGELO",
+    1002
+  ]
+}

@@ -38,7 +38,7 @@ window.VPFData = (() => {
   async function request(url,options={}){const controller=new AbortController();const id=setTimeout(()=>controller.abort(),12000);try{const r=await fetch(url,{cache:'no-store',...options,signal:controller.signal});if(!r.ok)throw Error(`HTTP ${r.status}`);return r;}finally{clearTimeout(id);}}
   async function json(url,options){return (await request(url,options)).json();}
   async function live(){
-    if(cfg.apiBase){const d=await json(cfg.apiBase+'/api/live');if(d.season!==season())throw Error('API ещё не открыл текущий сезон');return d;}
+    
     if(!cfg.sheetEnabled)throw Error('Источник статистики отключён');
     const base='https://docs.google.com/spreadsheets/d/'+encodeURIComponent(cfg.sheetId)+'/gviz/tq?tqx=out:csv&gid='+encodeURIComponent(cfg.sheetGid??0);
     const url=base+'&headers=1&range=A1:BF11&_='+Date.now();
@@ -48,9 +48,12 @@ window.VPFData = (() => {
       time='';try{const raw=await (await request(base+'&range=BF3:BF3&headers=0&_='+Date.now())).text();time=raw.trim().split(/\r?\n/).pop().replace(/^"|"$/g,'').trim();}catch{}
     }
     const d=fromSheet(rows,time);if(d.season!==season())throw Error('Таблица пока содержит данные предыдущего месяца');
-    d.checkedAt=new Date().toISOString();saveCached(d);return d;
+    d.checkedAt=new Date().toISOString();saveCached(d);
+    if(cfg.apiBase){try{const more=await json(cfg.apiBase+'/api/public');if(more.season!==d.season)throw Error('Несовпадение сезона');for(const key of ['players','tournaments','elo','clubActivity'])if(Array.isArray(more[key]))d[key]=more[key];d.detailUpdated=more.updated||null;d.detailStatus=more.status||{};}catch{d.detailError='Дополнительная статистика бота временно недоступна';}}
+    return d;
   }
   async function archives(){const local=await json('data/archives.json').catch(()=>({}));let remote=[];if(cfg.apiBase){try{remote=await json(`${cfg.apiBase}/api/archives`);}catch{}}return {local,remote:Array.isArray(remote)?remote:[]};}
-  async function archive(id,local){if(cfg.apiBase){try{return await json(`${cfg.apiBase}/api/archives/${encodeURIComponent(id)}`);}catch{}}return local[id]||null;}
-  return {months,season,name,display,numeric,parseCSV,fromSheet,readCached,live,archives,archive,json};
+  async function archive(id,local){if(local[id])return local[id];if(cfg.apiBase){try{const d=await json(`${cfg.apiBase}/api/archives/${encodeURIComponent(id)}`);if(d.season===id)return d;}catch{}}return null;}
+  async function publishedSnapshot(){const d=await json('data/latest-public.json');if(d.season!==season()||d.source!=='Публичная таблица VPF'||numeric(d.plus)===null||numeric(d.total)===null)throw Error('Нет сохранённого снимка текущего месяца');return {...d,stale:true};}
+  return {months,season,name,display,numeric,parseCSV,fromSheet,readCached,live,archives,archive,publishedSnapshot,json};
 })();
